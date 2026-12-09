@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 37 24% 94%;            /* bone #F5F1EA */
+  --foreground: 30 8% 7%;              /* deep ink #141210 */
+  --card: 0 0% 100%;
+  --card-foreground: 30 8% 7%;
+  --popover: 37 24% 97%;
+  --popover-foreground: 30 8% 7%;
+  --primary: 30 8% 7%;                 /* ink as primary action colour */
+  --primary-foreground: 37 24% 94%;
+  --secondary: 38 22% 81%;             /* warm stone */
+  --secondary-foreground: 30 8% 7%;
+  --muted: 38 22% 88%;
+  --muted-foreground: 32 12% 36%;
+  --accent: 38 30% 66%;                /* sand */
+  --accent-foreground: 30 8% 7%;
+  --destructive: 0 58% 40%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 36 18% 78%;
+  --input: 36 18% 70%;
+  --ring: 14 39% 46%;                  /* muted terracotta focus ring */
+  --radius: 0;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: 'ss01' on;
+  }
+  ::selection {
+    @apply bg-terracotta/20;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    @apply uppercase;
+    font-size: 0.6875rem;
+    letter-spacing: 0.22em;
+    font-weight: 500;
+  }
+  .motto {
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-style: italic;
+  }
+}
