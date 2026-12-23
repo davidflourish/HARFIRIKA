@@ -13,10 +13,10 @@ export default function AboutPage() {
       <section className="bg-ink px-4 py-24 text-center text-bone md:px-8 md:py-36">
         <p className="eyebrow text-bone/50">The House of HARFIRIKA</p>
         <h1 className="mx-auto mt-6 max-w-3xl font-display text-4xl leading-[1.15] md:text-6xl">
-          We are not a fast-fashion retailer.
+          A house built on restraint and hand-craft.
         </h1>
         <p className="motto mx-auto mt-6 max-w-xl text-lg text-bone/70 md:text-xl">
-         A house built on restraint and hand-craft.
+         Wear the Legacy. Crafted for Distinction.
         </p>
       </section>
 
