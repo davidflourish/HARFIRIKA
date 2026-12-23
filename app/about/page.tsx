@@ -16,7 +16,7 @@ export default function AboutPage() {
           We are not a fast-fashion retailer.
         </h1>
         <p className="motto mx-auto mt-6 max-w-xl text-lg text-bone/70 md:text-xl">
-          Wear the Legacy. Crafted for Distinction.
+         A house built on restraint and hand-craft.
         </p>
       </section>
 
@@ -24,21 +24,21 @@ export default function AboutPage() {
         <h2 className="font-display text-2xl md:text-3xl">Where we begin</h2>
         <div className="mt-6 space-y-5 text-base leading-relaxed text-ink/75">
           <p>
-            HARFIRIKA was founded on a simple conviction: that clothing can be a statement of
-            identity, not just a covering for the body. We make contemporary traditional garments
-            for men and women who understand that true elegance is quiet, considered, and rooted.
+            We are a house built on a refusal. In an industry that chases trends, speeds up production, and treats clothing as disposable,
+            HARFIRIKA chose a different path. We do not measure success in volume or seasons. We measure it in permanence.
+            Clothing is not a covering for the body it is a statement of identity, meant to be worn with quiet confidence and kept for years.
           </p>
           <p>
-            Our home is Lagos. Our workshop sits in a small studio where the same families that have
-            supplied our craft for a generation still work by hand. Every garment passes through
-            nine hand-guided operations before it leaves the door, and we never produce more than
-            forty pieces of any design at a time.
+            Our home is Lagos, and our heritage lives in a small studio where the same families who have supplied our craft for a generation still work by hand.
+            Every garment that leaves our workshop carries their history—passed through nine hand-guided operations before it ever reaches the door. We never produce more than forty pieces of any design at a time. 
+            Scarcity is not a marketing tactic for us; it is the natural result of honoring the hands that make the work and the time true craftsmanship requires.
           </p>
           <p>
-            We choose cloth that holds its shape through years of wear — long-staple cotton, mulberry
-            silk, canvas-fronted collars. Seams are single-needle topstitched. Embroidery is worked
-            by hand across roughly four hours per piece. Hand-rolled edges run nearly three metres
-            per garment because a machine hem would stiffen the fall of the cloth.
+            True distinction is quiet, considered, and rooted. It is found in cloth chosen to hold its shape through years of wear: long-staple cotton, mulberry silk, canvas-fronted collars.
+            It is in seams that are single-needle topstitched, and embroidery worked entirely by hand across roughly four hours per piece.
+            It is in hand-rolled edges running nearly three metres per garment—because we know a machine hem would stiffen the fall of the cloth.
+
+            Every detail is a deliberate decision to preserve the drape, the movement, and the integrity of the garment.
           </p>
         </div>
       </section>
@@ -77,7 +77,7 @@ export default function AboutPage() {
 
       <section className="mx-auto max-w-3xl px-4 py-20 text-center md:px-8 md:py-28">
         <p className="motto text-lg text-ink/70 md:text-xl">
-          Every HARFIRIKA garment is a statement of distinction. We invite you to wear the legacy.
+          A quiet statement of identity, made by hand to endure.
         </p>
       </section>
     </div>
