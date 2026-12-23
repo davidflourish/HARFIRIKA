@@ -42,7 +42,7 @@ export const SITE = {
   name: 'HARFIRIKA',
   motto: 'Wear the Legacy. Crafted for Distinction.',
   url: 'https://harfirika.com',
-  email: 'hello@harfirika.com',
-  phone: '+234 800 000 0000',
+  email: 'harfirikaclothingofficial@gmail.com',
+  phone: '+234 7033917378',
   address: '14b Akin Adesola Street, Victoria Island, Lagos, Nigeria',
 } as const;
